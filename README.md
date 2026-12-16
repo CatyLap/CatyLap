@@ -1,6 +1,6 @@
 # Hola, soy Caty 👋
 
-**Desarrolladora front-end junior** · React + TypeScript · Jujuy, Argentina
+**Desarrolladora web junior** (React + TypeScript) · Contadora · SQL y análisis de datos · Jujuy, Argentina
 
 Vengo de **administración y facturación**: sé lo que cuesta un cliente que no te encuentra o un pedido perdido. Hoy uso ese conocimiento para construir software que resuelva problemas reales, trabajando con IA pero verificando cada resultado.
 
@@ -29,4 +29,5 @@ En [FeriaAndina](https://github.com/CatyLap/FeriaAndina) están mis tareas del c
 
 ## 📫 Contacto
 
-[LinkedIn](PEGAR-LINK-DE-LINKEDIN) · 🎥 [Mi pitch de 60 s](https://youtu.be/j91Un9DdosE)
+· [LinkedIn](https://www.linkedin.com/in/catalina-laporta)
+· 🎥 [Mi pitch de 60 s](https://youtu.be/j91Un9DdosE)
